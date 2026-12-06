@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.grach.mobstack.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["LivingEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
